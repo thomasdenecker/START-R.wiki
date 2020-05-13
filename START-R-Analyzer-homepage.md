@@ -1,0 +1,3 @@
+<p align="center"><img src="https://github.com/thomasdenecker/START-R/blob/master/docs/Images/wiki/a.png" alt="step A" width="100%"></p>
+
+START-R Analyzer is designed to analyze RT data with 5 steps: normalisation, smoothing, TTR and CTR detections and differential analysis. Several options are available and can be selected by the user for each step. All the steps are organized in workflow with a “Next” button allowing the user to access the next page. Each input is checked to avoid incorrect analyses. A link to the website containing precisions on the START-R Analyzer protocol and START-R Viewer use is available in this [homepage](https://thomasdenecker.github.io/START-R/).
