@@ -1,0 +1,3 @@
+<p align="center"><img src="https://github.com/thomasdenecker/START-R/blob/master/docs/Images/wiki/d.png" alt="Step D" width="100%"></p>
+
+The next step is the choice of the normalisation’s algorithms that the user wants to apply to the data. For each method available for each step of the normalisation (intra array, inter replica and inter experience), a short explanation of the method will be displayed on the screen when checked by the user.
