@@ -1,0 +1,3 @@
+<p align="center"><img src="https://github.com/thomasdenecker/START-R/blob/master/docs/Images/wiki/b.png" alt="Step B" width="100%"></p>
+
+The initialisation step consists in choosing the analyzed organism which can be either Human (for microarray data obtained with the hg18 genome assembly), or No centromere (for example for Drosophila genomic data) or Others (for human data obtained with a genome assembly higher than hg19 or for other species). We have to note that it’s also possible to upload a file containing the centromeres coordinates for non mammalian organisms. The user has then to choose to perform a differential analysis or not. “Prev” and “Next” buttons allow the user to move forward or backward within START-R Analyzer.
