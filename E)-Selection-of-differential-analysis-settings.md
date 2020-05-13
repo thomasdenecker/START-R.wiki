@@ -1,0 +1,3 @@
+<p align="center"><img src="https://github.com/thomasdenecker/START-R/blob/master/docs/Images/wiki/e.png" alt="Step E" width="100%"></p>
+
+The set up of the analysis parameters is next chosen by the user. For each step, the objective of the analysis is described beside. The smoothing method is chosen with a drop-down menu and a short description of the method is displayed on a dialog box. An additional option allows to fix the span to control the degree of smoothing. The second step is the TTR detection which is followed by the segmentation step to detect the CTR. The user can then adjust the standard deviation if wanted. The last step is the fusion that will combine the results of the TTR and CTR detections.
