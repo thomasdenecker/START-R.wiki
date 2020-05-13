@@ -1,4 +1,14 @@
-Welcome to the START-R wiki!
+<p align="center"><img src="https://github.com/thomasdenecker/START-R/blob/master/docs/Images/Logo_START_R.svg" alt="logo" height="150px"></p>
+
+------
+
+[![DOI](https://zenodo.org/badge/127922557.svg)](https://zenodo.org/badge/latestdoi/127922557)
+
+Visit our website : https://thomasdenecker.github.io/START-R/
+
+------
+
+## Welcome to the START-R wiki!
 
 The START-R suite is able to analyze all types of genome-wide RT data formats like microarray data, Repli-seq data with Early/Late and S/G1 ratios and RT data from multiple organisms. 
 
